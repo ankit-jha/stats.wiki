@@ -1,1 +1,1 @@
-![R squared](https://en.wikipedia.org/wiki/Coefficient_of_determination#/media/File:Coefficient_of_Determination.svg)
+![R squared](https://upload.wikimedia.org/wikipedia/commons/8/86/Coefficient_of_Determination.svg)
