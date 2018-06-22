@@ -12,5 +12,6 @@ values are small, then the penalty term in the above equation will minimize, but
 
 In general Ridge regression performs well when number of predictors are very large(p > n).
 
+It is best to apply ridge regression after standardizing the predictor.
 
 https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-ridge-lasso-regression-python/
