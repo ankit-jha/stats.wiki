@@ -4,3 +4,6 @@ Discrete : PMF
 Continuous : PDF
 
 Cumulative: CDF
+
+What is a distribution ?
+Distribution is a pattern that characterizes random variable
