@@ -1,0 +1,1 @@
+PCA is a method of compressing a lot of data into something that captures the essence of original data.
