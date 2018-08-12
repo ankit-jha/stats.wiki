@@ -1,12 +1,13 @@
-https://www.youtube.com/watch?v=0Pd3dc1GcHc#action=share
+
 https://www.youtube.com/watch?v=pTmLQvMM-1M&frags=pl%2Cwn
 T-test
-Signal/Noise  
-Assumptions:
-Normal Distribution
-Similar Variance
-Same number of samples (20-30+)
+* Signal/Noise  
+* Assumptions:
+* Normal Distribution
+* Similar Variance
+* Same number of samples (20-30+)
 
+https://www.youtube.com/watch?v=0Pd3dc1GcHc#action=share
 The t score is a ratio between the difference between two groups and the difference within the groups.
 
 ANOVA
