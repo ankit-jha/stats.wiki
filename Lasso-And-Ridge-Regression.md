@@ -1,4 +1,4 @@
-
+![](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_2.png)
 
 The ridge regression has two important advantages over the linear regression. The most important one is that it penalizes the estimates. It doesn't penalize all the feature’s estimate arbitrarily. If estimates (β)
 β
