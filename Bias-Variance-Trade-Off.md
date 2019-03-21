@@ -7,3 +7,6 @@ https://www.youtube.com/watch?v=VusKAosxxyk
 
 Blog
 http://scott.fortmann-roe.com/docs/BiasVariance.html#fn:1
+
+
+https://elitedatascience.com/bias-variance-tradeoff
