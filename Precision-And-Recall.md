@@ -14,6 +14,8 @@ Recall=(TruePositives)/(TruePositives+FalseNegatives)
 
 Recall=(TruePositives)/(totalactualpositives)
 
+Recall is same as sensitivity
+
 **Accuracy**
 
 Accuracy=(TruePositives+TrueNegatives)/(TruePositives+FalsePositives+TrueNegatives+FalseNegatives)
