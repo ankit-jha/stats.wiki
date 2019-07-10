@@ -22,9 +22,9 @@ Accuracy=(TruePositives+TrueNegatives)/(TruePositives+FalsePositives+TrueNegativ
 
 Precision=(totalsamplesyourclassifierrecognizedcorrectly)/(totalsamplesyourclassified)
 
-**F Score**
+**F1 Score**
 
-F = 2∗P∗R/(P+R) (Harmonic Mean)
+F1 = 2∗P∗R/(P+R) (Harmonic Mean)
 
 **We use the harmonic mean instead of a simple average because it punishes extreme values.**
 **It's a single metric that combines recall and precision using the harmonic mean**
