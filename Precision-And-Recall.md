@@ -20,7 +20,7 @@ Recall is same as sensitivity
 
 Accuracy=(TruePositives+TrueNegatives)/(TruePositives+FalsePositives+TrueNegatives+FalseNegatives)
 
-Precision=(totalsamplesyourclassifierrecognizedcorrectly)/(totalsamplesyourclassified)
+Accuracy=(totalsamplesyourclassifierrecognizedcorrectly)/(totalsamplesyourclassified)
 
 **F1 Score**
 
