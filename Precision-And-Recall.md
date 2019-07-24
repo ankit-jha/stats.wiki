@@ -31,3 +31,5 @@ F1 = 2∗P∗R/(P+R) (Harmonic Mean)
 
 
 [Understanding](https://towardsdatascience.com/beyond-accuracy-precision-and-recall-3da06bea9f6c)
+
+[Sensitivity And Specificity](https://www.differencebetween.com/difference-between-sensitivity-and-vs-specificity/)
