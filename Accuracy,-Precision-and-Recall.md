@@ -35,7 +35,10 @@ Recall is important when the cost of false negatives is high
 
 **F1 Score**
 
-F1 = 2∗P∗R/(P+R) (Harmonic Mean)
+<img src="https://render.githubusercontent.com/render/math?math=\huge F%20%3D%20%5Cfrac%7B2%20%5Ctimes%20P%20%5Ctimes%20R%7D%7BP%20%2B%20R%7D">
+
+
+(Harmonic Mean)
 
 **We use the harmonic mean instead of a simple average because it punishes extreme values.**
 **It's a single metric that combines recall and precision using the harmonic mean**
