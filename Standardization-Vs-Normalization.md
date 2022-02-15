@@ -13,6 +13,25 @@ Normalization works by rescaling the data value between 0 and 1.
 ### Standardization
 
 ```python
+>>> from sklearn.preprocessing import StandardScaler
+>>> data = [[0, 0], [0, 0], [1, 1], [1, 1]]
+>>> scaler = StandardScaler()
+>>> print(scaler.fit(data))
+StandardScaler()
+>>> print(scaler.mean_)
+[0.5 0.5]
+>>> print(scaler.transform(data))
+[[-1. -1.]
+ [-1. -1.]
+ [ 1.  1.]
+ [ 1.  1.]]
+>>> print(scaler.transform([[2, 2]]))
+[[3. 3.]]
+```
+
+### Normalization
+
+```python
 >>> from sklearn.preprocessing import MinMaxScaler
 >>> data = [[-1, 2], [-0.5, 6], [0, 10], [1, 18]]
 >>> scaler = MinMaxScaler()
